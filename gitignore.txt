@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data & models (too large for git -> upload to Drive)
+data/
+*.pth
+*.pt
+*.bin
+*.safetensors
+task1_image_classifier/models/*.pth
+task2_text_classifier/models/distilbert_imdb/
+!**/models/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
